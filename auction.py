@@ -49,22 +49,12 @@ class Auction():
                      standing_bid = bid
                      winner = bidder
             
-                # Display winner
-                 self.cli.display("\n~~~~~~~~\n")
-                 self.cli.display(f"Winner is {winner}. Winning bid is {standing_bid}.")
+            # Display winner
+            self.cli.display("\n~~~~~~~~\n")
+            self.cli.display(f"Winner is {winner}. Winning bid is {standing_bid}.")
             
         elif choix == 'English':
             # Input bidders
-                    bidders = []
-                    for index in count(1):
-                        bidder = self.cli.prompt(
-                            f"Enter name for bidder {index} (enter nothing to move on):"
-                        )
-                        if not bidder:
-                            break
-                        bidders.append(bidder)
-                    self.cli.display(f"\nBidders are: {', '.join(bidders)}\n")
-            
                     # Collect bids
                     standing_bid = opening_bid
                     winner = None
